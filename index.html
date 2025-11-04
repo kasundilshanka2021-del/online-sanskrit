@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Online Sanskrit Class Video</title>
+  <style>
+    body {
+      font-family: system-ui, "Segoe UI", Roboto, Arial;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 10px;
+    }
+    p {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #000;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+      margin-top: 20px;
+    }
+    .video-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Weekly Sanskrit Class</h1>
+    <p>Watch the class video below. (Download option disabled on Drive settings.)</p>
+    
+    <div class="video-wrap">
+      <!-- Google Drive embed link -->
+      <iframe 
+        src="https://drive.google.com/file/d/1agTzpzEmVGzl46Vz0BNe3TY3NJIonJQw/preview" 
+        allow="autoplay; encrypted-media" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</body>
+</html>
